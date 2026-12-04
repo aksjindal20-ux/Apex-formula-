@@ -1,0 +1,6 @@
+{
+  "name": "Apex Formula",
+  "description": "Next-generation browser Formula racing simulator featuring 3D PBR open-wheel cars, realistic tire and aerodynamic physics, 10 international circuits, 20-driver championship and career modes, steering wheel support, dynamic weather, pit strategy, and live telemetry HUD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
